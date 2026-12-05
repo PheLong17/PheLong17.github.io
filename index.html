@@ -5,14 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PheLong — Mobile App Developer</title>
 <meta name="description" content="PheLong builds friendly, family-safe mobile apps for Android.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="logo.png">
 <style>
   :root {
-    --bg: #fdf8f1;
+    --bg: #fdf5ea;
     --card: #ffffff;
     --ink: #2f2a26;
     --muted: #6d6459;
-    --accent: #f06424;
-    --line: #ece3d6;
+    --accent: #fe5729;
+    --brand: #300271;
+    --line: #ece0cf;
   }
   * { box-sizing: border-box; }
   body {
@@ -24,16 +27,12 @@
   }
   main { max-width: 680px; margin: 0 auto; }
   header { text-align: center; margin-bottom: 40px; }
-  .mark {
-    width: 72px; height: 72px; margin: 0 auto 20px;
-    border-radius: 24px;
-    background: linear-gradient(145deg, #ff8a4c, var(--accent));
-    color: #fff;
-    font-size: 32px; font-weight: 700;
-    display: flex; align-items: center; justify-content: center;
-    box-shadow: 0 8px 20px rgba(240, 100, 36, .28);
+  .logo {
+    display: block;
+    width: 132px; height: 132px;
+    margin: 0 auto 16px;
   }
-  h1 { margin: 0 0 8px; font-size: 32px; letter-spacing: -.4px; }
+  h1 { margin: 0 0 8px; font-size: 32px; letter-spacing: -.4px; color: var(--brand); }
   .tagline { margin: 0; color: var(--muted); }
   section {
     background: var(--card);
@@ -42,7 +41,7 @@
     padding: 24px 26px;
     margin-bottom: 18px;
   }
-  h2 { margin: 0 0 10px; font-size: 18px; }
+  h2 { margin: 0 0 10px; font-size: 18px; color: var(--brand); }
   p { margin: 0 0 12px; }
   p:last-child { margin-bottom: 0; }
   ul { margin: 0; padding-left: 20px; color: var(--muted); }
@@ -58,7 +57,7 @@
 <body>
 <main>
   <header>
-    <div class="mark">PL</div>
+    <img class="logo" src="logo.png" width="132" height="132" alt="PheLong logo">
     <h1>PheLong</h1>
     <p class="tagline">Independent mobile app developer</p>
   </header>
@@ -85,7 +84,7 @@
   <section>
     <h2>Contact</h2>
     <p>Questions, bug reports or business enquiries are welcome at
-      <a href="mailto:late20m@gmail.com">late20m@gmail.com</a>.</p>
+      <a href="mailto:yen0535@gmail.com">yen0535@gmail.com</a>.</p>
   </section>
 
   <footer>
